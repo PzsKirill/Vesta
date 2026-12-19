@@ -1,0 +1,19 @@
+# Secrets and personal notes
+.env
+.env.*
+CLAUDE.local.md
+
+# Internal project materials
+/.claude/
+/analytics/
+/docs/
+/CLAUDE.md
+
+# Tooling
+node_modules/
+.tmp-checks/
+.tmp-*/
+*.log
+
+# Saved browser sessions (contain store cookies)
+*-state.json

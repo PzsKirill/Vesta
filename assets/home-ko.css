@@ -1,0 +1,210 @@
+@font-face {
+  font-family: "Noto Sans KR Homepage";
+  src: url("fonts/noto-sans-kr-home.woff2") format("woff2");
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+:root[lang^="ko"] {
+  --sans: "Noto Sans KR Homepage", "Noto Sans KR", "Public Sans", "Malgun Gothic", Arial, sans-serif;
+  --korean-heading-size: clamp(1.75rem, 4.3vw, 4.0625rem);
+  font-family: var(--sans);
+  line-height: 1.7;
+}
+
+:root[lang^="ko"] :is(.hero h1, .section-heading h2, .story h2) {
+  font-size: var(--korean-heading-size);
+  font-weight: 500;
+  line-height: 1.3077;
+  letter-spacing: -.01em;
+  white-space: pre-line;
+}
+
+:root[lang^="ko"] .eyebrow,
+:root[lang^="ko"] .filters button {
+  font-size: .75rem;
+  line-height: 18px;
+}
+
+:root[lang^="ko"] .desktop-nav .nav-button {
+  letter-spacing: 0;
+}
+
+:root[lang^="ko"] .product-info .category {
+  font-size: .75rem;
+  line-height: 18px;
+}
+
+:root[lang^="ko"] .product-info .market-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 18px;
+  font-family: "Public Sans", sans-serif;
+}
+
+:root[lang^="ko"] .product-info .market-links .market-link {
+  margin: 0;
+}
+
+:root[lang^="ko"] :is([data-reviews-label]:lang(en), .review-translation) {
+  font-family: "Public Sans", sans-serif;
+}
+
+@media (min-width: 1101px) {
+  :root[lang^="ko"] :is(.hero .button, .shop-all .button, .add-button, .standard-action, .story .button, .promotion-actions .button, .newsletter-form .button) {
+    min-height: 55px;
+    padding: 11px 24px;
+    font-size: 1.375rem;
+    line-height: 31px;
+    letter-spacing: -.01em;
+  }
+
+  :root[lang^="ko"] .hero h1 {
+    max-width: 701px;
+  }
+
+  :root[lang^="ko"] .hero-lead {
+    font-size: 1.25rem;
+    line-height: 34px;
+  }
+
+  :root[lang^="ko"] .hero .button,
+  :root[lang^="ko"] .promotion-actions .button {
+    min-width: 0;
+  }
+
+  :root[lang^="ko"] .section-heading > p:last-child:not(.eyebrow),
+  :root[lang^="ko"] .product-info h3 + p {
+    line-height: 27px;
+  }
+
+  :root[lang^="ko"] .product-info .category {
+    min-height: 26px;
+  }
+
+  :root[lang^="ko"] .product-info .market-links {
+    width: calc(100% + 30px);
+  }
+
+  :root[lang^="ko"] .product-format {
+    line-height: 22px;
+  }
+
+  :root[lang^="ko"] .product-benefit {
+    line-height: 22px;
+  }
+
+  :root[lang^="ko"] .add-button {
+    min-width: min(220px, calc(100% - 24px));
+  }
+
+  :root[lang^="ko"] :is(.proof-note h3, .proof-bottom a, .promotion-actions .text-link) {
+    font-size: 1.375rem;
+    line-height: 31px;
+  }
+
+  :root[lang^="ko"] .proof-note p {
+    line-height: 27px;
+  }
+
+  :root[lang^="ko"] .proof-bottom p,
+  :root[lang^="ko"] .standard-grid h3,
+  :root[lang^="ko"] .footer-tagline {
+    font-size: 1.8125rem;
+    font-weight: 500;
+    line-height: 39px;
+    letter-spacing: -.01em;
+  }
+
+  :root[lang^="ko"] .standard-grid {
+    align-self: start;
+    grid-auto-rows: auto;
+  }
+
+  :root[lang^="ko"] .standard-grid li > span {
+    display: grid;
+    width: max-content;
+  }
+
+  :root[lang^="ko"] .standard-grid p {
+    line-height: 27px;
+  }
+
+  :root[lang^="ko"] .standard-action {
+    margin-top: 26px;
+  }
+
+  :root[lang^="ko"] .story h2 {
+    text-wrap: wrap;
+    word-break: normal;
+  }
+
+  :root[lang^="ko"] .story-copy > p:not(.eyebrow) {
+    line-height: 27px;
+  }
+
+  :root[lang^="ko"] .promotion-description {
+    line-height: 34px;
+  }
+
+  :root[lang^="ko"] .promotion-actions {
+    gap: 12px 24px;
+  }
+
+  :root[lang^="ko"] .newsletter .reorder,
+  :root[lang^="ko"] .newsletter .signup-consent,
+  :root[lang^="ko"] .footer .signup-consent {
+    line-height: 22px;
+  }
+
+  :root[lang^="ko"] .footer-links {
+    width: min(100%, 451px);
+    grid-template-columns: minmax(0, 167fr) minmax(0, 92fr) minmax(0, 96fr);
+  }
+
+  :root[lang^="ko"] .footer-brand p {
+    padding-inline-start: 16px;
+  }
+
+  :root[lang^="ko"] .footer-brand p::before {
+    inset-inline-start: 0;
+  }
+
+  :root[lang^="ko"] .footer-tagline {
+    min-height: 39px;
+    margin-block: 61px 62px;
+  }
+
+  :root[lang^="ko"] .footer-links > div {
+    line-height: 27px;
+  }
+
+  :root[lang^="ko"] :is(.footer-bottom, .disclaimer) {
+    line-height: 22px;
+  }
+}
+
+@media (min-width: 1450px) {
+  :root[lang^="ko"] .standard-grid h3,
+  :root[lang^="ko"] .footer-shop .category {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 719px) {
+  :root[lang="ko-KR"] .reviews-heading .eyebrow {
+    display: block;
+  }
+
+  :root[lang^="ko"] :is(.hero h1, .story h2) {
+    font-size: clamp(1.875rem, 8vw, 2.75rem);
+  }
+
+  :root[lang^="ko"] .product-info .market-links {
+    gap: 0 8px;
+    margin-top: 8px;
+  }
+}

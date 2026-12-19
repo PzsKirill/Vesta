@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f4">
+  <title>Vesta Natural Health | Natural Health Products for Mothers</title>
+  <meta name="description" content="Natural health products, made for mothers.">
+  <link rel="preload" href="assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/header.css">
+  <link rel="stylesheet" href="assets/footer.css">
+  <link rel="stylesheet" href="assets/home-ko.css">
+  <link rel="stylesheet" href="assets/cart.css">
+  <script defer src="assets/home-ko.js"></script>
+  <script defer src="assets/header-menu.js"></script>
+  <script defer src="assets/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="header">
+    <div class="header-bar">
+      <a class="brand" href="#main" aria-label="Vesta home">
+        <img class="brand-light" src="assets/images/logo-light.svg" alt="" width="120" height="32">
+        <img class="brand-dark" src="assets/images/logo-dark.svg" alt="" width="120" height="32">
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <button type="button" class="nav-button" data-panel="shop" aria-controls="shop-panel" aria-expanded="false">Shop <span class="icon icon-chevron" aria-hidden="true"></span></button>
+        <button type="button" class="nav-button" data-panel="about" aria-controls="about-panel" aria-expanded="false">About us <span class="icon icon-chevron" aria-hidden="true"></span></button>
+        <button type="button" class="nav-button" data-preview="Contact us">Contact us</button>
+        <button type="button" class="nav-button" data-panel="region" aria-controls="region-panel" aria-expanded="false"><span class="icon icon-globe" aria-hidden="true"></span><span data-market-label>Canada · EN</span><span class="icon icon-chevron" aria-hidden="true"></span></button>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button" type="button" data-dialog="search-dialog" aria-label="Search"><span class="icon icon-search" aria-hidden="true"></span></button>
+        <button class="icon-button account-button" type="button" data-preview="Account" aria-label="Account"><span class="icon icon-account" aria-hidden="true"></span></button>
+        <button class="icon-button cart-button" type="button" data-dialog="cart-dialog" aria-label="Cart"><span class="icon icon-cart" aria-hidden="true"></span><span class="cart-count" hidden data-cart-count></span></button>
+        <button class="icon-button menu-button" type="button" data-dialog="menu-dialog" aria-label="Menu" aria-haspopup="dialog"><span class="menu-icon" aria-hidden="true"></span></button>
+      </div>
+    </div>
+    <nav id="shop-panel" class="header-panel" aria-label="Shop" hidden>
+      <div class="header-shop">
+        <div class="header-shop-categories">
+          <p class="eyebrow">Shop by concern</p>
+          <div class="header-concerns" role="group" aria-label="Shop by concern">
+            <button type="button" class="header-concern category-aging" data-menu-concern="aging" aria-pressed="true"><span>Aging Well, Vitality &amp; Longevity</span><small>5</small></button>
+            <button type="button" class="header-concern category-immune" data-menu-concern="immune" aria-pressed="false"><span>Immune &amp; Respiratory</span><small>3</small></button>
+            <button type="button" class="header-concern category-women" data-menu-concern="women" aria-pressed="false"><span>Women’s Health &amp; Life Stages</span><small>1</small></button>
+            <button type="button" class="header-concern category-heart" data-menu-concern="heart" aria-pressed="false"><span>Heart &amp; Metabolic</span><small>3</small></button>
+            <button type="button" class="header-concern category-gut" data-menu-concern="gut" aria-pressed="false"><span>Gut, Digestive &amp; Oral</span><small>2</small></button>
+            <button type="button" class="header-concern category-sleep" data-menu-concern="sleep" aria-pressed="false"><span>Mind, Stress &amp; Sleep</span><small>2</small></button>
+          </div>
+          <div class="header-shop-shortcuts">
+            <a class="header-concern" href="#best-sellers" data-show-concern="all"><img src="assets/images/header-best-sellers.svg" alt="" width="18" height="18"><span>Best sellers</span></a>
+            <button type="button" class="header-concern" data-preview="All products"><img src="assets/images/header-all-products.svg" alt="" width="18" height="18"><span>All products</span><small>16</small></button>
+          </div>
+        </div>
+        <div class="header-shop-products" data-menu-products></div>
+        <div class="header-featured">
+          <p class="eyebrow">Featured in this concern</p>
+          <div data-menu-featured></div>
+        </div>
+      </div>
+    </nav>
+    <nav id="about-panel" class="header-panel" aria-label="About us" hidden>
+      <div class="header-about">
+        <p class="eyebrow">About Vesta</p>
+        <div class="header-about-cards">
+          <a class="header-about-card" href="#our-story">
+            <span class="header-about-media"><img src="assets/images/header-our-story.webp" alt="" width="914" height="400" loading="lazy"></span>
+            <div><h2>Our Story</h2><p>The health of a family is often built on the health of one woman. Vesta exists to support her.</p></div>
+          </a>
+          <a class="header-about-card" href="#our-standard">
+            <span class="header-about-media"><img src="assets/images/header-our-standards.webp" alt="" width="914" height="400" loading="lazy"></span>
+            <div><h2>Our Standards</h2><p>Don't take our word for it. Check our work.</p></div>
+          </a>
+          <button type="button" class="header-about-card" data-preview="Where to buy">
+            <span class="header-about-media"><img src="assets/images/header-where-to-buy.webp" alt="" width="914" height="400" loading="lazy"></span>
+            <span class="header-about-card-copy"><strong>Where to buy</strong><small>Shop direct, or through the marketplace for your country.</small></span>
+          </button>
+        </div>
+        <div class="header-about-links">
+          <button type="button" class="header-about-link" data-preview="FAQ">
+            <img src="assets/images/header-faq.svg" alt="" width="22" height="22">
+            <span><strong>FAQ</strong><small>Answered plainly</small></span>
+            <span class="header-about-arrow"><img src="assets/images/header-about-arrow.svg" alt="" width="18" height="18"></span>
+          </button>
+          <button type="button" class="header-about-link" data-preview="Partners">
+            <img src="assets/images/header-partners.svg" alt="" width="22" height="22">
+            <span><strong>Partners</strong><small>For stockists</small></span>
+            <span class="header-about-arrow"><img src="assets/images/header-about-arrow.svg" alt="" width="18" height="18"></span>
+          </button>
+          <a class="header-about-link" href="#newsletter">
+            <img src="assets/images/header-letters.svg" alt="" width="22" height="22">
+            <span><strong>Letters</strong><small>Notes from us</small></span>
+            <span class="header-about-arrow"><img src="assets/images/header-about-arrow.svg" alt="" width="18" height="18"></span>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <div id="region-panel" class="header-panel header-region" role="region" aria-labelledby="header-region-title" hidden>
+      <form class="market-form" data-market-form>
+        <p class="eyebrow" id="header-region-title">Shop in</p>
+        <label class="market-option"><input name="market" type="radio" value="CA" checked><span><strong>Canada</strong><small>English · CAD · Shop on Amazon</small></span></label>
+        <label class="market-option"><input name="market" type="radio" value="KR"><span><strong><span lang="ko">대한민국</span> <span class="header-region-name">South Korea</span></strong><small><span lang="ko">한국어</span> · KRW · Shop on Coupang or Naver</small></span></label>
+        <p class="header-region-description">Each market has its own language, currency, products and marketplace. Products only appear once they are cleared for that market, so the range can differ.</p>
+        <button type="submit" class="button button-primary">Switch market</button>
+      </form>
+    </div>
+  </header>
+  <div class="header-scrim" data-header-scrim aria-hidden="true" hidden></div>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="section-photo">
+        <source media="(max-width: 719px)" srcset="assets/images/hero-mobile.webp">
+        <img src="assets/images/hero.webp" alt="" width="2400" height="1016" fetchpriority="high">
+      </picture>
+      <div class="container hero-copy">
+        <p class="eyebrow hero-label"><span class="hero-label-wide">Natural health products, made for mothers</span><span class="hero-label-mobile">Canadian health products for mothers</span></p>
+        <h1 id="hero-title"><span class="headline-line">Care for the one who</span> <span class="headline-line">cares <em>for everyone.</em></span></h1>
+        <p class="hero-lead">The health of a family is often built on the health of one woman. Vesta exists to support her.</p>
+        <a class="button button-primary" href="#best-sellers">Shop by concern</a>
+      </div>
+    </section>
+
+    <section class="best-sellers" id="best-sellers" aria-labelledby="best-sellers-title">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Best sellers</p>
+          <h2 id="best-sellers-title">Where most people <em>start</em></h2>
+          <p>Four of our most-chosen products. Each one has a licence number you can look up before you buy.</p>
+        </div>
+        <div class="filters" id="home-concerns" role="group" aria-label="Shop by concern" data-groups="4">
+          <button type="button" data-concern="all" aria-pressed="true">All</button>
+          <button type="button" data-concern="immune" aria-pressed="false">Immune &amp; Respiratory</button>
+          <button type="button" data-concern="women" aria-pressed="false">Women's Health</button>
+          <button type="button" data-concern="heart" aria-pressed="false">Heart &amp; Metabolic</button>
+          <button type="button" data-concern="sleep" aria-pressed="false">Mind · Stress · Sleep</button>
+        </div>
+        <div class="product-grid" aria-label="Best sellers" tabindex="0">
+          <article class="product-card" id="magnesium" data-product="magnesium" data-category="sleep">
+            <div class="product-visual">
+              <img src="assets/images/magnesium.png" alt="Vesta Magnesium bottle" width="518" height="518" loading="lazy">
+              <button type="button" class="button button-primary add-button" data-add="magnesium" aria-label="Add Magnesium to cart"><img src="assets/images/plus.svg" width="18" height="18" alt=""> Add to cart</button>
+            </div>
+            <div class="product-info">
+              <p class="category category-sleep">Mind, Stress &amp; Sleep</p><h3>Magnesium</h3><p>[price]</p>
+              <p class="product-benefit">[Approved benefit line]</p><p class="product-format">120 capsules</p>
+              <button class="text-link market-link" type="button" data-preview="Shop on Amazon"><span data-marketplace>Shop on Amazon</span><img src="assets/images/external.svg" width="14" height="14" alt=""></button>
+            </div>
+          </article>
+          <article class="product-card" id="policosanol" data-product="policosanol" data-category="heart">
+            <div class="product-visual">
+              <img src="assets/images/policosanol.png" alt="Vesta Policosanol bottle" width="518" height="518" loading="lazy">
+              <button class="product-image-button" type="button" data-preview="Policosanol" aria-label="View Policosanol" tabindex="-1"></button>
+              <button type="button" class="button button-primary add-button" data-add="policosanol" aria-label="Add Policosanol to cart"><img src="assets/images/plus.svg" width="18" height="18" alt=""> Add to cart</button>
+            </div>
+            <div class="product-info">
+              <p class="category category-heart">Heart &amp; Metabolic</p><h3 class="product-clickable-title">Policosanol<button class="product-title-button" type="button" data-preview="Policosanol" aria-label="View Policosanol details"></button></h3><p>[price]</p>
+              <p class="product-benefit">Cholesterol and circulation support<span class="product-benefit-mobile">. Also some longer text here.</span></p><p class="product-format">120 vegetable capsules</p>
+              <button class="text-link market-link" type="button" data-preview="Shop on Amazon"><span data-marketplace>Shop on Amazon</span><img src="assets/images/external.svg" width="14" height="14" alt=""></button>
+            </div>
+          </article>
+          <article class="product-card" id="immuno-pro" data-product="immuno-pro" data-category="immune">
+            <div class="product-visual">
+              <img src="assets/images/immuno-pro.png" alt="Vesta Immuno Pro bottle" width="518" height="518" loading="lazy">
+              <button type="button" class="button button-primary add-button" data-add="immuno-pro" aria-label="Add Immuno Pro to cart"><img src="assets/images/plus.svg" width="18" height="18" alt=""> Add to cart</button>
+            </div>
+            <div class="product-info">
+              <p class="category category-immune">Immune &amp; Respiratory</p><h3>Immuno Pro</h3><p>[price]</p>
+              <p class="product-benefit">Immune support</p><p class="product-format">120 vegetable capsules</p>
+              <button class="text-link market-link" type="button" data-preview="Shop on Amazon"><span data-marketplace>Shop on Amazon</span><img src="assets/images/external.svg" width="14" height="14" alt=""></button>
+            </div>
+          </article>
+          <article class="product-card" id="gum-care" data-product="gum-care" data-category="gut">
+            <div class="product-visual">
+              <img src="assets/images/gum-care.png" alt="Vesta Gum Care bottle" width="518" height="518" loading="lazy">
+              <button type="button" class="button button-primary add-button" data-add="gum-care" aria-label="Add Gum Care to cart"><img src="assets/images/plus.svg" width="18" height="18" alt=""> Add to cart</button>
+            </div>
+            <div class="product-info">
+              <p class="category category-gut">Gut, Digestive &amp; Oral</p><h3>Gum Care</h3><p>[price]</p>
+              <p class="product-benefit">Supports gum health</p><p class="product-format">120 vegetable capsules</p>
+              <button class="text-link market-link" type="button" data-preview="Shop on Amazon"><span data-marketplace>Shop on Amazon</span><img src="assets/images/external.svg" width="14" height="14" alt=""></button>
+            </div>
+          </article>
+          <article class="product-card" id="luna-balance" data-product="luna-balance" data-category="women" hidden>
+            <div class="product-visual">
+              <img src="assets/images/luna-balance.png" alt="Vesta Luna Balance bottle" width="518" height="518" loading="lazy">
+              <button type="button" class="button button-primary add-button" data-add="luna-balance" aria-label="Add Luna Balance to cart"><img src="assets/images/plus.svg" width="18" height="18" alt=""> Add to cart</button>
+            </div>
+            <div class="product-info">
+              <p class="category category-women">Women’s Health &amp; Life Stages</p><h3>Luna Balance</h3><p>[price]</p>
+              <p class="product-benefit">Female hormone balance</p><p class="product-format">120 vegetable capsules</p>
+              <button class="text-link market-link" type="button" data-preview="Shop on Amazon"><span data-marketplace>Shop on Amazon</span><img src="assets/images/external.svg" width="14" height="14" alt=""></button>
+            </div>
+          </article>
+          <button class="concern-card" type="button" data-concern-card hidden>
+            <span class="concern-card-media"><img alt="" width="640" height="432" loading="lazy"></span>
+            <span class="concern-card-copy">
+              <span><strong data-concern-title></strong><small>[n] products in this group</small></span>
+              <span class="concern-card-arrow" aria-hidden="true"></span>
+            </span>
+          </button>
+        </div>
+        <p class="sr-only" role="status" data-filter-status></p>
+        <div class="shop-all"><button type="button" class="button button-outline" data-preview="All products A to Z">Shop all</button></div>
+      </div>
+    </section>
+
+    <section class="proof" id="check-our-work" aria-labelledby="proof-title">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Check our work yourself</p>
+          <h2 id="proof-title">Don't take <em>our word</em> for it.</h2>
+        </div>
+        <div class="proof-diagram">
+          <img class="proof-glow" src="assets/images/proof-glow.svg" alt="" width="318" height="44" loading="lazy">
+          <div class="proof-bottle">
+            <img src="assets/images/policosanol-label.png" width="998" height="998" alt="Policosanol bottle showing the product label" loading="lazy">
+            <div class="proof-pins" role="group" aria-label="Label details">
+              <button class="proof-pin pin-licence" type="button" data-proof="licence" aria-label="Licence numbers" aria-controls="proof-licence" aria-pressed="false">01</button>
+              <button class="proof-pin pin-label" type="button" data-proof="label" aria-label="Plain-language labels" aria-controls="proof-label" aria-pressed="true">02</button>
+              <button class="proof-pin pin-testing" type="button" data-proof="testing" aria-label="Batch testing" aria-controls="proof-testing" aria-pressed="false">03</button>
+            </div>
+          </div>
+          <div class="proof-dots" role="group" aria-label="Choose a label detail">
+            <button type="button" data-proof="label" aria-label="Plain-language labels" aria-controls="proof-label" aria-pressed="true"></button>
+            <button type="button" data-proof="licence" aria-label="Licence numbers" aria-controls="proof-licence" aria-pressed="false"></button>
+            <button type="button" data-proof="testing" aria-label="Batch testing" aria-controls="proof-testing" aria-pressed="false"></button>
+          </div>
+          <div class="proof-notes" aria-live="polite">
+            <article class="proof-note note-label is-active" id="proof-label">
+              <img src="assets/images/cautions.svg" width="32" height="32" alt="" loading="lazy">
+              <h3>Labels you can actually read</h3>
+              <p>Plain-language ingredients and clear directions, with nothing hidden in a proprietary blend.</p>
+            </article>
+            <article class="proof-note note-licence" id="proof-licence">
+              <img src="assets/images/verify.svg" width="32" height="32" alt="" loading="lazy">
+              <h3>Licence numbers you can look up</h3>
+              <p>Our licensed natural health products carry an eight-digit NPN you can check in Health Canada's public database.</p>
+            </article>
+            <article class="proof-note note-testing" id="proof-testing">
+              <img src="assets/images/certificate.svg" width="32" height="32" alt="" loading="lazy">
+              <h3>Tested at three checkpoints</h3>
+              <p>Every batch is checked for identity, purity and strength before it ships. The results are yours to look up.</p>
+            </article>
+          </div>
+          <picture class="proof-leader proof-leader-label">
+            <source media="(max-width: 1100px)" srcset="assets/images/proof-leader-label-tablet.svg" width="155" height="103">
+            <img src="assets/images/proof-leader-label.svg" alt="" width="151" height="100" loading="lazy">
+          </picture>
+          <picture class="proof-leader proof-leader-licence">
+            <source media="(max-width: 1100px)" srcset="assets/images/proof-leader-licence-tablet.svg" width="119" height="80">
+            <img src="assets/images/proof-leader-licence.svg" alt="" width="114" height="77" loading="lazy">
+          </picture>
+          <picture class="proof-leader proof-leader-testing">
+            <source media="(max-width: 1100px)" srcset="assets/images/proof-leader-testing-tablet.svg" width="72" height="49">
+            <img src="assets/images/proof-leader-testing.svg" alt="" width="137" height="81" loading="lazy">
+          </picture>
+          <img class="proof-point proof-point-label" src="assets/images/proof-point-label.svg" alt="" width="9" height="9" loading="lazy">
+          <img class="proof-point proof-point-licence" src="assets/images/proof-point-licence.svg" alt="" width="9" height="9" loading="lazy">
+          <img class="proof-point proof-point-testing" src="assets/images/proof-point-testing.svg" alt="" width="9" height="9" loading="lazy">
+        </div>
+        <div class="proof-bottom">
+          <p>No trends. No theatre.<br>Just the foundations your health is built on.</p>
+          <a class="text-link" href="#our-standard">See how to check our work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="standard" id="our-standard" aria-labelledby="standard-title">
+      <div class="container standard-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Our standard</p><h2 id="standard-title">The Vesta <em>standard</em></h2>
+        </div>
+        <ol class="standard-grid">
+          <li><span>01</span><h3>She comes first.</h3><p>Every product starts with one question: will this genuinely help a woman feel healthier, stronger, and better supported in her daily life?</p></li>
+          <li><span>02</span><h3>Made with intention.</h3><p>Each product has one clear reason to exist. If we can't explain it simply, we don't make it.</p></li>
+          <li><span>03</span><h3>Held to a higher standard.</h3><p>Made to Health Canada natural health product standards, with licence numbers on the label you can look up yourself.</p></li>
+          <li><span>04</span><h3>Built for real life.</h3><p>Simple routines that fit the day you actually have, not the one you don't.</p></li>
+        </ol>
+        <button class="button button-outline standard-action" type="button" data-preview="Our standards">Learn more</button>
+      </div>
+    </section>
+
+    <section class="story" id="our-story" aria-labelledby="story-title">
+      <picture class="section-photo">
+        <source media="(max-width: 719px)" srcset="assets/images/story-mobile.webp">
+        <img src="assets/images/story.webp" alt="" width="1920" height="1238" loading="lazy">
+      </picture>
+      <div class="container story-copy">
+        <p class="eyebrow">Why Vesta exists</p>
+        <h2 id="story-title"><span class="headline-line"><em>Healthy families</em> don't</span> <span class="headline-line">happen by accident.</span></h2>
+        <p>Behind every thriving family is often a woman carrying far more than anyone realises. Her health influences the health of everyone around her.</p>
+        <button type="button" class="button button-light" data-preview="Our story">Read our story</button>
+      </div>
+    </section>
+
+    <section class="testimonials" aria-labelledby="reviews-title">
+      <div class="container testimonials-layout">
+        <div class="section-heading reviews-heading">
+          <p class="eyebrow" data-reviews-label>From Coupang and Naver · translated</p>
+          <h2 id="reviews-title">What customers <span class="reviews-title-ending"><span data-reviews-country hidden>in </span><em data-reviews-title>say</em></span></h2>
+        </div>
+        <div class="review-links"><span>More reviews on:</span><button class="text-link" type="button" data-preview="Coupang">Coupang</button><button class="text-link" type="button" data-preview="Naver">Naver</button></div>
+        <div class="review-grid" aria-label="Customer reviews" tabindex="0">
+          <article class="review" id="review-1">
+            <div class="review-top">
+              <img src="assets/images/review-stars.svg" width="96" height="16" alt="5 out of 5 stars">
+              <span class="verified"><img src="assets/images/verified.svg" width="14" height="14" alt="">Verified on Coupang</span>
+            </div>
+            <blockquote><p class="review-translation">Carefully packed and fast delivery. The label states the ingredients and amounts exactly, which I trust.</p><p class="review-original" lang="ko" hidden>포장이 꼼꼼하고 배송이 빨랐어요. 라벨에 성분과 함량이 정확히 적혀 있어서 믿음이 갑니다.</p></blockquote>
+            <div class="review-controls"><span class="translation-label">Translated from Korean</span><button type="button" class="text-link" data-original aria-pressed="false">Show original</button></div>
+            <div class="review-byline"><span><span lang="ko">김*영</span> on <strong>Luna Balance</strong></span><time datetime="2026-10-12">Oct 12, 2026</time></div>
+          </article>
+          <article class="review" id="review-2">
+            <div class="review-top">
+              <img src="assets/images/review-stars.svg" width="96" height="16" alt="5 out of 5 stars">
+              <span class="verified"><img src="assets/images/verified.svg" width="14" height="14" alt="">Verified on Coupang</span>
+            </div>
+            <blockquote><p class="review-translation">Bought it for my parents. One capsule a day, so they say it's easy to keep up.</p><p class="review-original" lang="ko" hidden>부모님 드리려고 샀어요. 하루 한 알이라 챙기기 쉽다고 하세요.</p></blockquote>
+            <div class="review-controls"><span class="translation-label">Translated from Korean</span><button type="button" class="text-link" data-original aria-pressed="false">Show original</button></div>
+            <div class="review-byline"><span><span lang="ko">이*준</span> on <strong>Policosanol</strong></span><time datetime="2026-10-12">Oct 12, 2026</time></div>
+          </article>
+          <article class="review" id="review-3">
+            <div class="review-top">
+              <img src="assets/images/review-stars.svg" width="96" height="16" alt="5 out of 5 stars">
+              <span class="verified"><img src="assets/images/verified.svg" width="14" height="14" alt="">Verified on Coupang</span>
+            </div>
+            <blockquote><p class="review-translation">The capsules are small and easy to swallow. I've reordered.</p><p class="review-original" lang="ko" hidden>캡슐이 작아서 삼키기 편해요. 재구매했습니다.</p></blockquote>
+            <div class="review-controls"><span class="translation-label">Translated from Korean</span><button type="button" class="text-link" data-original aria-pressed="false">Show original</button></div>
+            <div class="review-byline"><span><span lang="ko">박*연</span> on <strong>Immuno Pro</strong></span><time datetime="2026-10-12">Oct 12, 2026</time></div>
+          </article>
+        </div>
+        <div class="review-dots" role="group" aria-label="Choose a review">
+          <button type="button" data-review="review-1" aria-label="Show review 1" aria-current="true"></button>
+          <button type="button" data-review="review-2" aria-label="Show review 2" aria-current="false"></button>
+          <button type="button" data-review="review-3" aria-label="Show review 3" aria-current="false"></button>
+        </div>
+        <p class="review-note">Reviews from Coupang and Naver, translated from Korean by vesta. Tap “Show original” to read them as written.</p>
+      </div>
+    </section>
+
+    <section class="promotion" aria-labelledby="promotion-title">
+      <div class="promotion-banner">
+        <picture class="section-photo">
+          <img src="assets/images/promotion.webp" alt="" width="1920" height="1080" loading="lazy">
+        </picture>
+        <div class="promotion-copy">
+          <p class="eyebrow promotion-label">New</p>
+          <h2 id="promotion-title">Vesta</h2>
+          <p class="promotion-description">[Two lines about the new product or the current promotion, supplied by Vesta.]</p>
+          <div class="promotion-actions">
+            <button type="button" class="button button-primary" data-preview="Shop Sleep formula">Shop Sleep formula</button>
+            <button type="button" class="text-link" data-preview="See what's in it">See what's in it</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="newsletter-inner">
+        <div class="section-heading centered">
+          <p class="eyebrow">Newsletter</p><h2 id="newsletter-title">Letters from the <em>quiet hour</em></h2>
+          <p>One short letter a month. Honest answers, gentle reminders, and news from us. No pressure, and nothing we wouldn't send a friend.</p>
+        </div>
+        <form class="newsletter-form" data-newsletter>
+          <div class="email-row">
+            <label for="newsletter-email" class="sr-only">Your email address</label>
+            <input id="newsletter-email" type="email" placeholder="Your email address" autocomplete="email" required>
+            <button type="submit" class="button button-primary">Get the letters</button>
+          </div>
+          <div class="newsletter-details">
+            <label class="reorder"><input type="checkbox"> Remind me when it's time to reorder</label>
+            <p class="signup-consent">By signing up you agree to receive monthly emails from Vesta Natural Health.<br> Unsubscribe any time. <button class="text-button" type="button" data-preview="Privacy policy">Privacy Policy.</button></p>
+          </div>
+          <p role="status" class="form-status" hidden>Newsletter signup is unavailable in this local preview.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-lead">
+          <div class="footer-brand"><a href="#main" aria-label="Vesta home"><img src="assets/images/logo-footer.svg" alt="" width="180" height="49" loading="lazy"></a><p>Natural health products, made for mothers.</p></div>
+          <p class="footer-tagline">She is the <em>foundation.</em></p>
+          <form class="footer-form" data-newsletter>
+            <label for="footer-email">Letters from the quiet hour</label>
+            <div class="email-row">
+              <input id="footer-email" type="email" aria-label="Your email address" placeholder="Your email address" autocomplete="email" required>
+              <button class="button button-light" type="submit" aria-label="Get the letters"><img src="assets/images/newsletter-arrow.svg" width="22" height="22" alt=""></button>
+            </div>
+            <p class="signup-consent">By signing up you agree to receive monthly emails from Vesta Natural Health. Unsubscribe any time. <button class="text-button" type="button" data-preview="Privacy policy">Privacy Policy.</button></p>
+            <p class="form-status" role="status" hidden>Newsletter signup is unavailable in this local preview.</p>
+          </form>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <div class="footer-shop">
+            <h2 class="eyebrow">Shop</h2>
+            <a class="category" href="#best-sellers" data-show-concern="all">All products A to Z</a>
+            <button class="text-button category category-aging" type="button" data-preview="Aging Well, Vitality &amp; Longevity">Aging Well, Vitality &amp; Longevity</button>
+            <a class="category category-immune" href="#best-sellers" data-show-concern="immune">Immune &amp; Respiratory</a>
+            <a class="category category-women" href="#best-sellers" data-show-concern="women">Women’s Health &amp; Life Stages</a>
+            <a class="category category-heart" href="#best-sellers" data-show-concern="heart">Heart &amp; Metabolic</a>
+            <a class="category category-gut" href="#best-sellers" data-show-concern="gut">Gut, Digestive &amp; Oral</a>
+            <a class="category category-sleep" href="#best-sellers" data-show-concern="sleep">Mind, Stress &amp; Sleep</a>
+            <span class="category category-family">Family Health <small>Soon</small></span>
+          </div>
+          <div>
+            <h2 class="eyebrow">About</h2>
+            <a href="#our-story">Our story</a><a href="#our-standard">Our standards</a><button class="text-button" type="button" data-preview="Where to buy">Where to buy</button><button class="text-button" type="button" data-preview="Partners">Partners</button>
+          </div>
+          <div>
+            <h2 class="eyebrow">Help</h2>
+            <button type="button" class="text-button" data-preview="Track your order">Track your order</button><button type="button" class="text-button" data-preview="Shipping">Shipping</button><button type="button" class="text-button" data-preview="Returns and refunds">Returns and refunds</button><button type="button" class="text-button" data-preview="FAQ">FAQ</button><button type="button" class="text-button" data-preview="Contact">Contact</button>
+          </div>
+        </nav>
+      </div>
+      <p class="disclaimer">Information on this site is general and is not medical advice. Always read and follow the label. Talk to a healthcare professional before starting a natural health product, especially if you are pregnant, breastfeeding, taking medication, or managing a health condition.</p>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <button type="button" class="text-button" data-preview="Privacy policy">Privacy policy</button><button type="button" class="text-button" data-preview="Terms of service">Terms of service</button><button type="button" class="text-button" data-preview="Accessibility">Accessibility</button><button type="button" class="text-button" data-preview="Cookie preferences">Cookie preferences</button>
+        </div>
+        <p>© 2026 Vesta Natural Health. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="dialog drawer" id="menu-dialog" aria-labelledby="menu-title">
+    <div class="menu-drawer-top">
+      <h2 class="sr-only" id="menu-title">Menu</h2>
+      <button type="button" class="icon-button menu-drawer-close" data-close aria-label="Close menu"><img src="assets/images/menu-close.svg" width="24" height="24" alt=""></button>
+    </div>
+    <div class="menu-drawer-content" data-menu-screen="home">
+      <nav class="drawer-menu" aria-label="Main navigation">
+        <div class="menu-drawer-group">
+          <h3 class="eyebrow">Shop</h3>
+          <a class="menu-drawer-link" href="#best-sellers" data-show-concern="all">Shop all products A to Z</a>
+          <button class="menu-drawer-link" type="button" data-drawer-screen="concerns" aria-controls="menu-concerns">Shop by concern <img src="assets/images/menu-chevron.svg" width="32" height="32" alt=""></button>
+        </div>
+        <div class="menu-drawer-group">
+          <h3 class="eyebrow">About</h3>
+          <a class="menu-drawer-link" href="#our-story">Our Story</a>
+          <a class="menu-drawer-link" href="#our-standard">Our Standards</a>
+          <button class="menu-drawer-link" type="button" data-preview="Journal">Journal</button>
+        </div>
+        <div class="menu-drawer-group">
+          <button class="menu-drawer-link" type="button" data-preview="Track your order">Track your order</button>
+          <button class="menu-drawer-link" type="button" data-preview="Sign in">Sign in</button>
+        </div>
+      </nav>
+      <form class="menu-preferences" data-market-form>
+        <fieldset>
+          <legend class="eyebrow">Ship to</legend>
+          <div class="menu-country-options">
+            <label><input type="radio" name="market" value="CA" checked><span>Canada</span></label>
+            <label><input type="radio" name="market" value="KR"><span>South Korea <small lang="ko">대한민국</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="eyebrow">Language</legend>
+          <div class="menu-language-options">
+            <label><input type="radio" name="language" value="EN" checked><span>English</span></label>
+            <label><input type="radio" name="language" value="KO"><span lang="ko">한국어</span></label>
+            <label><input type="radio" name="language" value="FR"><span lang="fr">Français</span></label>
+          </div>
+        </fieldset>
+        <p>What you see depends on where your order ships, not the language: products, trust information and marketplaces.</p>
+        <button class="button button-primary" type="submit">Update</button>
+      </form>
+    </div>
+    <div class="menu-drawer-subscreen" data-menu-screen="concerns" id="menu-concerns" hidden>
+      <div class="menu-subheader">
+        <button type="button" class="icon-button" data-drawer-screen="home" aria-label="Back to menu"><img src="assets/images/menu-back.svg" width="24" height="24" alt=""></button>
+        <h3>Shop by concern</h3>
+      </div>
+      <nav class="menu-concern-list" aria-label="Concerns">
+        <h4 class="eyebrow">Concerns</h4>
+        <button class="menu-concern category-aging" type="button" data-preview="Aging Well, Vitality &amp; Longevity"><span>Aging Well, Vitality &amp; Longevity</span><small>5</small></button>
+        <a class="menu-concern category-immune" href="#best-sellers" data-show-concern="immune"><span>Immune &amp; Respiratory</span><small>3</small></a>
+        <a class="menu-concern category-women" href="#best-sellers" data-show-concern="women"><span>Women's Health &amp; Life Stages</span><small>2</small></a>
+        <a class="menu-concern category-heart" href="#best-sellers" data-show-concern="heart"><span>Heart &amp; Metabolic</span><small>3</small></a>
+        <a class="menu-concern category-gut" href="#best-sellers" data-show-concern="gut"><span>Gut, Digestive &amp; Oral</span><small>2</small></a>
+        <a class="menu-concern category-sleep" href="#best-sellers" data-show-concern="sleep"><span>Mind, Stress &amp; Sleep</span><small>2</small></a>
+        <div class="menu-concern-shortcuts">
+          <a class="menu-concern" href="#best-sellers" data-show-concern="all"><img src="assets/images/header-best-sellers.svg" alt="" width="18" height="18"><span>Best sellers</span></a>
+          <a class="menu-concern" href="#best-sellers" data-show-concern="all"><img src="assets/images/header-all-products.svg" alt="" width="16" height="16"><span>All products A to Z</span></a>
+        </div>
+      </nav>
+    </div>
+  </dialog>
+  <dialog class="dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-heading"><h2 id="search-title">Search</h2><button type="button" class="icon-button close-dialog" data-close aria-label="Close search">×</button></div>
+    <label class="sr-only" for="catalogue-search">Search products</label>
+    <input class="search-input" type="search" id="catalogue-search" placeholder="Search products" autocomplete="off" autofocus>
+    <ul class="search-results" data-search-results></ul>
+    <p role="status" class="sr-only" data-search-status></p>
+  </dialog>
+  <dialog class="dialog drawer cart-drawer" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <h2 id="cart-title">Your cart</h2>
+      <button class="cart-close" type="button" data-close aria-label="Close cart" autofocus><img src="assets/images/cart-close.svg" width="18" height="18" alt=""></button>
+    </div>
+    <div class="cart-shipping">
+      <span data-cart-destination>Shipping to Canada.</span>
+      <button class="text-link" type="button" data-dialog="market-dialog">Change where you ship</button>
+    </div>
+    <div class="cart-content" tabindex="0" role="region" aria-label="Cart items">
+      <div class="cart-undo" data-cart-undo hidden>
+        <span data-cart-undo-message role="status"></span>
+        <button type="button" class="text-link" data-undo-cart>Undo</button>
+      </div>
+      <ul class="cart-items" data-cart-items hidden></ul>
+      <section class="cart-empty" data-cart-empty aria-labelledby="cart-empty-title">
+        <div class="cart-empty-icon"><img src="assets/images/cart-empty.svg" width="32" height="32" alt=""></div>
+        <div class="cart-empty-copy">
+          <h3 id="cart-empty-title">Your cart is empty</h3>
+          <p>Nothing here yet. Have a look at what we make, or start with what's helping most people right now.</p>
+        </div>
+        <div class="cart-empty-actions">
+          <a class="button button-primary" href="#home-concerns" data-show-concern="all">Shop by concern</a>
+          <a class="button button-outline" href="#best-sellers" data-show-concern="all">Shop all</a>
+        </div>
+        <div class="cart-empty-marketplaces" data-cart-marketplaces hidden>
+          <p>Prefer to buy where you already shop?</p>
+          <div><button type="button" class="text-link" data-preview="Coupang">Also on Coupang</button> <span>and</span> <button type="button" class="text-link" data-preview="Naver">Naver</button></div>
+        </div>
+      </section>
+    </div>
+    <div class="cart-summary-wrap" data-cart-summary hidden>
+      <div class="cart-summary">
+        <form class="cart-discount" data-cart-discount>
+          <label class="sr-only" for="cart-discount-code">Discount code</label>
+          <div class="cart-discount-row">
+            <input id="cart-discount-code" placeholder="Enter discount code" autocomplete="off" required>
+            <button class="button button-outline" type="submit">Apply</button>
+          </div>
+          <p class="cart-feedback" data-cart-discount-status role="status" hidden></p>
+        </form>
+        <hr class="cart-summary-divider">
+        <div class="cart-subtotal"><span>Subtotal</span><strong data-cart-subtotal>[subtotal] CAD</strong></div>
+        <p class="cart-tax-note"><img src="assets/images/cart-info.svg" width="16" height="16" alt=""><span data-cart-tax>Shipping and taxes are calculated at checkout.</span></p>
+        <button type="button" class="button button-primary cart-checkout" data-cart-checkout>Checkout</button>
+        <p class="cart-feedback" data-cart-checkout-status role="status" hidden></p>
+        <p class="cart-wallet">Express wallet buttons, rendered by Shopify</p>
+        <button class="button button-outline cart-keep-looking" type="button" data-close>Keep looking</button>
+      </div>
+    </div>
+  </dialog>
+  <template id="cart-line-template">
+    <li class="cart-line">
+      <div class="cart-line-thumb"><img width="64" height="64" alt=""></div>
+      <div class="cart-line-info">
+        <h3 class="cart-line-name"></h3>
+        <p class="cart-line-detail"></p>
+        <div class="cart-line-controls">
+          <div class="cart-quantity">
+            <button type="button" data-change="-1"><img src="assets/images/cart-minus.svg" width="20" height="20" alt=""></button>
+            <span></span>
+            <button type="button" data-change="1"><img src="assets/images/cart-plus.svg" width="20" height="20" alt=""></button>
+          </div>
+          <button class="text-link cart-remove" type="button" data-remove-cart>Remove</button>
+        </div>
+      </div>
+      <span class="cart-line-total"></span>
+    </li>
+  </template>
+  <dialog class="dialog" id="market-dialog" aria-labelledby="market-title">
+    <div class="dialog-heading"><h2 id="market-title">Shop in</h2><button type="button" class="icon-button close-dialog" data-close aria-label="Close market selector">×</button></div>
+    <form class="market-form" data-market-form>
+      <label class="market-option"><input name="market" type="radio" value="CA" checked><span><strong>Canada</strong><small>English · CAD · Shop on Amazon</small></span></label>
+      <label class="market-option"><input name="market" type="radio" value="KR"><span><strong><span lang="ko">대한민국</span> South Korea</strong><small><span lang="ko">한국어</span> · KRW · Shop on Coupang or Naver</small></span></label>
+      <p>Each market has its own language, currency, products and marketplace. Products only appear once they are cleared for that market, so the range can differ.</p>
+      <button type="submit" class="button button-primary">Switch market</button>
+    </form>
+  </dialog>
+  <dialog class="dialog" id="preview-dialog" aria-labelledby="preview-title">
+    <div class="dialog-heading"><h2 id="preview-title">Local preview</h2><button type="button" class="icon-button close-dialog" data-close aria-label="Close">×</button></div>
+    <p>This destination is unavailable in the local preview.</p>
+  </dialog>
+  <p class="sr-only" role="status" data-cart-status></p>
+</body>
+</html>
