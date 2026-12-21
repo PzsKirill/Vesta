@@ -1284,6 +1284,7 @@ em {
   }
 
   .product-card,
+  .concern-card,
   .review {
     scroll-snap-align: start;
   }
